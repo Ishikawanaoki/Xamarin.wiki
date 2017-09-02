@@ -25,6 +25,7 @@ namespace MyFirstApp
 
 ![](http://yuml.me/diagram/scruffy/class/[Customer]<>1->*[Order] "yUML")
 
+<img src="https://yuml.me/diagram/scruffy/class/[note: How to Run App!{bg:cornsilk}],[XamarinApp]<->[AndroidSDK], [XamarinApp]<->[iOSSDK], [AndroidSDK]<->[.NETLib],[XamarinApp]<->[.NETLib], [.NETLib]<->[MonoRT], [MonoRT]*-*>[Studio], [iOSSDK]<->[.NETLib], [.NETLib]<->[MonoRT], [.NETLib]<->[XamarinBH], [XamarinBH]<->[XamarinStudio], [MonoRT]<->[XamarinStudio]" > 
 <img src="https://yuml.me/diagram/scruffy/class/[note: You can stick notes on diagrams too!{bg:cornsilk}],[Customer]<>1-orders 0..*>[Order], [Order]++*-*>[LineItem], [Order]-1>[DeliveryMethod], [Order]*-*>[Product], [Category]<->[Product], [DeliveryMethod]^[National], [DeliveryMethod]^[International]" > 
 <img src="https://yuml.me/diagram/scruffy/activity/(start)-><a>[kettle empty]->(Fill Kettle)->|b|,<a>[kettle full]->|b|->(Boil Kettle)->|c|,|b|->(Add Tea Bag)->(Add Milk)->|c|->(Pour Water)->(end),(Pour Water)->(end)" > 
 
